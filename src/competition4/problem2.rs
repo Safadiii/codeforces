@@ -27,7 +27,6 @@ fn main() {
         for spell_action in iter.next().unwrap() {
             println!("{}", spell_action);
         }
-        
-
+    
     }
 }
